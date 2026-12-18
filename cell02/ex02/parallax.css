@@ -1,0 +1,36 @@
+body {
+            margin: 0;
+        }
+        .parallax {
+            height: 100vh;
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .img-1 {
+            background-image: url("https://images.pexels.com/photos/5544050/pexels-photo-5544050.jpeg");
+        }
+        .img-2 {
+            background-image: url("https://images.pexels.com/photos/29346110/pexels-photo-29346110.jpeg");
+        }
+        .box-bottom {
+            width: 100%;
+            background-color: rgba(7, 0, 0, 0.9);
+            padding: 25px 0;
+            text-align: center;
+        }
+        .caixa-texto {
+            max-width: 600px;
+            margin: 0 auto;
+            color: #fff;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+        }
+        .box-bottom h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
